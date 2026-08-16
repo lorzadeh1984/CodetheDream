@@ -1,0 +1,11 @@
+# This script asks for the user's name and age and prints a message
+# with an age-appropriate category.
+name = input("Enter your name: ")       # string variable
+age = int(input("Enter your age: "))    # variable from user input (integer)
+print("Hello, " + name + "! You are " + str(age) + " years old.")
+if age < 13:
+    print("You are a child.")
+elif age < 20:
+    print("You are a teenager.")
+else:
+    print("You are an adult.")
